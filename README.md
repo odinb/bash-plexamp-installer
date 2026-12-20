@@ -8,6 +8,11 @@
 - [Q & A](#q--a)
 
 !!!!! This project is now legacy, and will not be maintained!!!!!<br />
+!!!!! This project is now legacy, and will not be maintained!!!!!<br />
+!!!!! This project is now legacy, and will not be maintained!!!!!<br />
+!!!!! This project is now legacy, and will not be maintained!!!!!<br />
+!!!!! This project is now legacy, and will not be maintained!!!!!<br />
+
 Please use Caldera instead! https://github.com/odinb/bash-caldera
 
 For more information and hardware used, see here:<br /> https://github.com/odinb/bash-plexamp-installer/wiki
