@@ -14,7 +14,11 @@
 !!!!! This project is now legacy, and will not be maintained!!!!!<br />
 
 Please use Caldera instead! https://github.com/odinb/bash-caldera
-
+<br />
+<br />
+<br />
+<br />
+<br />
 For more information and hardware used, see here:<br /> https://github.com/odinb/bash-plexamp-installer/wiki
 
 Assumes 64-bit capable Raspberry Pi HW and Raspberry Pi OS that is 64-bit.<br />
