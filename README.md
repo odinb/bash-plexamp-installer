@@ -7,6 +7,9 @@
   - [Re-running the script](#re-running-the-script)
 - [Q & A](#q--a)
 
+!!!!! This project is now legacy, and will not be maintained!!!!!
+Please use Caldera instead! https://github.com/odinb/bash-caldera
+
 For more information and hardware used, see here:<br /> https://github.com/odinb/bash-plexamp-installer/wiki
 
 Assumes 64-bit capable Raspberry Pi HW and Raspberry Pi OS that is 64-bit.<br />
